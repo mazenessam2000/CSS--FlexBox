@@ -1,0 +1,277 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.task1 div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100px;
+    width: 100px;
+    margin: 10px auto;
+
+    text-transform: capitalize;
+    font-weight: bold;
+
+    background-color: #EEE;
+    color: #FF5722;
+    box-shadow: 5px 0px 0 #FF5722, -5px 0px 0 #03A9F4;
+
+    border-radius: 50%;
+}
+
+.task2 .parent {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: space-between;
+
+    width: 600px;
+    height: 300px;
+    margin: 10px auto;
+    padding: 10px;
+
+    background-color: #EEE;
+}
+
+.task2 .parent div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-basis: calc(95% / 3);
+    height: 40px;
+
+    background-color: #F44336;
+    color: white;
+}
+
+.task3 .parent {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    width: 600px;
+    height: 300px;
+    margin: 10px auto;
+    padding: 10px;
+
+    background-color: #EEE;
+}
+
+.task3 .parent div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-basis: calc(95% / 3);
+
+    background-color: #607D8B;
+    color: white;
+}
+
+.task3 .parent .one {
+    order: 6;
+    align-self: flex-end;
+    height: 40px;
+}
+
+.task3 .parent .two {
+    order: 5;
+}
+
+.task3 .parent .three {
+    order: 2;
+    align-self: flex-start;
+    height: 40px;
+}
+
+.task3 .parent .four {
+    order: 3;
+}
+
+.task3 .parent .five {
+    order: 4;
+}
+
+.task3 .parent .six {
+    order: 1;
+}
+
+.task4 .parent {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    width: 600px;
+    height: 300px;
+    margin: 10px auto;
+    padding: 10px;
+
+    background-color: #EEE;
+}
+
+.task4 .parent div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-basis: calc(85% / 3);
+
+    background-color: #009688;
+    color: white;
+}
+
+.task4 .one,
+.task4 .three {
+    width: 30px;
+    align-self: flex-end;
+}
+
+.task4 .two {
+    width: 55%;
+    align-self: flex-start;
+}
+
+.task5 .parent {
+    display: flex;
+    justify-content: space-between;
+
+    width: 600px;
+    height: 300px;
+    margin: 10px auto;
+    padding: 10px;
+
+    background-color: #EEE;
+}
+
+.task5 .parent div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 110px;
+
+    color: white;
+}
+
+.task5 .parent .two,
+.task5 .parent .four {
+    align-self: flex-end;
+}
+
+.task5 .parent .one {
+    height: 150px;
+    background: orange;
+    order: 2;
+}
+
+.task5 .parent .two {
+    height: 150px;
+    background: #8bc34a;
+    order: 3;
+}
+
+.task5 .parent .three {
+    height: 150px;
+    background: #795548;
+    order: 4;
+}
+
+.task5 .parent .four {
+    height: 150px;
+    background: #673ab7;
+    order: 1;
+}
+
+.task6 {
+    display: flex;
+    flex-direction: column;
+
+    height: 100vh;
+}
+
+.task6 .header {
+    background-color: #eee;
+    display: flex;
+    flex-direction: row;
+}
+
+.task6 .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100px;
+    margin: 20px;
+    height: 50px;
+
+    background-color: #bbb;
+}
+
+.task6 .links {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-grow: 1;
+
+    list-style: none;
+
+    margin: 20px 20px 20px 0px;
+
+    background-color: #bbb;
+}
+
+.task6 .links li {
+    padding: 10px;
+}
+
+.task6 .content-body {
+    display: flex;
+    flex-direction: row;
+    flex-grow: 1;
+
+    background-color: #eee;
+}
+
+.content-body .content {
+    flex-grow: 1;
+    background: #bbb;
+
+    margin: 0px 20px 20px 20px;
+    padding: 20px;
+}
+
+.content-body .ads {
+    flex-basis: 400px;
+
+    margin: 0px 20px 20px 0px;
+    padding: 20px;
+
+    background: #bbb;
+}
+
+.task6 .footer {
+    display: flex;
+    background-color: #eee;
+}
+
+.task6 .copyright,
+.task6 .design {
+    background-color: #bbb;
+    padding: 20px;
+}
+
+.task6 .copyright {
+    flex-grow: 1;
+    margin: 0px 0px 20px 20px;
+}
+
+.task6 .design {
+    margin: 0px 20px 20px 0px;
+}
